@@ -4,6 +4,8 @@ Ever looked up a character just to remember their name and found out how they di
 
 TrueFan is an interactive character map for anime. Pick a series and the last episode you finished, then explore who’s who and how they’re connected. As you watch more episodes, the map fills in.
 
+[Try TrueFan](https://www.truefan.dev/) · [Explore the three-episode demo](https://www.truefan.dev/explore?media=lantern-harbor&progress=1&view=characters&from=surprise)
+
 ![TrueFan home page with an anime search box surrounded by series artwork](docs/screenshots/truefan.png)
 
 ## How TrueFan handles spoilers
