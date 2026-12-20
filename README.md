@@ -1,4 +1,4 @@
-# Spoiler-Aware Media Knowledge Graph
+# TrueFan — Spoiler-Aware Media Knowledge Graph
 
 A hackathon starter for exploring a story without learning what happens next.
 Choose media, enter how far you have finished, and explore the characters,
@@ -8,6 +8,10 @@ Normal wikis, Google searches, and AI assistants can reveal future information
 in a title, biography, relationship label, or answer. This project's solution is
 a temporal knowledge graph: every fact has a reveal point, and the backend
 returns only facts at or before the user's exact progress.
+
+![TrueFan home screen with an anime search box surrounded by series artwork](docs/screenshots/truefan.png)
+
+*Search for a series and set your episode progress to explore the characters and their connections.*
 
 ## What works now
 
